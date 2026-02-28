@@ -1,0 +1,122 @@
+[gd_scene load_steps=4 format=3 uid="uid://m2dge4uff6kn"]
+
+[ext_resource type="PackedScene" uid="uid://bjbibbysusx7t" path="res://Scenes/Demos/BaseDemo.tscn" id="1_yf28i"]
+[ext_resource type="Script" uid="uid://cdddsaw07oovv" path="res://Scripts/Demos/PerlinDemo.cs" id="2_r7gaa"]
+[ext_resource type="TileSet" uid="uid://cqfiil2lcify" path="res://Assets/Knit_Tiles.tres" id="3_xt1d4"]
+
+[node name="PerlinDemo" instance=ExtResource("1_yf28i")]
+script = ExtResource("2_r7gaa")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." index="0"]
+tile_set = ExtResource("3_xt1d4")
+
+[node name="FBM_CheckBox" type="CheckBox" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="0"]
+layout_mode = 2
+button_pressed = true
+text = "Use FBM"
+
+[node name="Label_Octaves" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="1"]
+layout_mode = 2
+text = "Num Octaves: 4"
+horizontal_alignment = 1
+
+[node name="Slider_Octaves" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="2"]
+layout_mode = 2
+min_value = 1.0
+max_value = 30.0
+value = 4.0
+
+[node name="Label_Persistence" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="3"]
+visible = false
+layout_mode = 2
+text = "Persistence: 0.5"
+horizontal_alignment = 1
+
+[node name="Slider_Persistence" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="4"]
+visible = false
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 0.5
+
+[node name="Label_Scale" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="5"]
+visible = false
+layout_mode = 2
+text = "Frequency Scale: 2"
+horizontal_alignment = 1
+
+[node name="Slider_Scale" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="6"]
+visible = false
+layout_mode = 2
+min_value = 1.0
+max_value = 20.0
+step = 0.5
+value = 2.0
+
+[node name="Threshold_Button" type="Button" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="7"]
+layout_mode = 2
+text = "Show Thresholds"
+
+[node name="Threshold_Box" type="VBoxContainer" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="8"]
+visible = false
+layout_mode = 2
+
+[node name="Label_Deep_Thresh" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="0"]
+layout_mode = 2
+text = "Deep Water Threshold: -.3"
+horizontal_alignment = 1
+
+[node name="Slider_Deep_Thresh" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="1"]
+layout_mode = 2
+min_value = -0.99
+max_value = 1.0
+step = 0.01
+value = -0.30000000000000004
+
+[node name="Label_Shallow_Thresh" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="2"]
+layout_mode = 2
+text = "Shallow Water Threshold: -.15"
+horizontal_alignment = 1
+
+[node name="Slider_Shallow_Thresh" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="3"]
+layout_mode = 2
+min_value = -0.99
+max_value = 1.0
+step = 0.01
+value = -0.15000000000000002
+
+[node name="Label_Beach_Thresh" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="4"]
+layout_mode = 2
+text = "Beach Threshold: 0"
+horizontal_alignment = 1
+
+[node name="Slider_Beach_Thresh" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="5"]
+layout_mode = 2
+min_value = -0.99
+max_value = 1.0
+step = 0.01
+value = 0.010000000000000009
+
+[node name="Label_Grass_Thresh" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="6"]
+layout_mode = 2
+text = "Grass Threshold: 0.15"
+horizontal_alignment = 1
+
+[node name="Slider_Grass_Thresh" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="7"]
+layout_mode = 2
+min_value = -0.99
+max_value = 1.0
+step = 0.01
+value = 0.15000000000000013
+
+[node name="Label_Mountain_Thresh" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="8"]
+layout_mode = 2
+text = "Mountain Threshold: 0.3"
+horizontal_alignment = 1
+
+[node name="Slider_Mountain_Thresh" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer/Threshold_Box" index="9"]
+layout_mode = 2
+min_value = -0.99
+max_value = 1.0
+step = 0.01
+value = 0.30000000000000004

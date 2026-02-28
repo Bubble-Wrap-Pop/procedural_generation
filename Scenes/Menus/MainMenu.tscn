@@ -1,0 +1,43 @@
+[gd_scene load_steps=2 format=3 uid="uid://vllhk8x30olv"]
+
+[ext_resource type="Script" uid="uid://d0pnq0na7ly7w" path="res://Scripts/MainMenu.cs" id="1_a8511"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_a8511")
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Procedural Generation Demo"
+
+[node name="Cellular_Button" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Cellular Automata"
+
+[node name="Perlin_Button" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Perlin Noise"
+
+[node name="Wave_Button" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Wave Function Collapse"
+
+[node name="Quit_Button" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Quit"

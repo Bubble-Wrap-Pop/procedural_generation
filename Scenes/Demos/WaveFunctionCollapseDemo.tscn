@@ -1,0 +1,30 @@
+[gd_scene load_steps=4 format=3 uid="uid://c61nawsgluywv"]
+
+[ext_resource type="PackedScene" uid="uid://bjbibbysusx7t" path="res://Scenes/Demos/BaseDemo.tscn" id="1_slhg2"]
+[ext_resource type="Script" uid="uid://csia42f7m8qkn" path="res://Scripts/Demos/WaveFunctionCollapseDemo.cs" id="2_20awv"]
+[ext_resource type="TileSet" uid="uid://c8gr8cbftxi10" path="res://Assets/wavefunctioncollapse.tres" id="2_hxm75"]
+
+[node name="WaveFunctionCollapseDemo" instance=ExtResource("1_slhg2")]
+script = ExtResource("2_20awv")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." index="0"]
+tile_set = ExtResource("2_hxm75")
+
+[node name="Label" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="0"]
+layout_mode = 2
+text = "Weight Presets:"
+
+[node name="OptionButton_WeightPreset" type="OptionButton" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="1"]
+layout_mode = 2
+selected = 0
+item_count = 5
+popup/item_0/text = "Balanced"
+popup/item_0/id = 0
+popup/item_1/text = "Only Corners"
+popup/item_1/id = 1
+popup/item_2/text = "Prefer Vertical Roads"
+popup/item_2/id = 2
+popup/item_3/text = "Prefer Horizontal Roads"
+popup/item_3/id = 3
+popup/item_4/text = "Prefer 4-Way Intersections"
+popup/item_4/id = 4
