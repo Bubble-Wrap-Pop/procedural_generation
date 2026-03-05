@@ -10,7 +10,9 @@ public partial class GameManager : Node
 		{ "Menu", "res://Scenes/Menus/MainMenu.tscn" },
 		{ "Cellular", "res://Scenes/Demos/CellularDemo.tscn" },
 		{ "Perlin", "res://Scenes/Demos/PerlinDemo.tscn" },
-		{ "Wave", "res://Scenes/Demos/WaveFunctionCollapseDemo.tscn" }
+		{ "Wave", "res://Scenes/Demos/WaveFunctionCollapseDemo.tscn" },
+		{"Binary", "res://Scenes/Demos/BinaryDemo.tscn"},
+		{"RandomWalk", "res://Scenes/Demos/RandomWalkDemo.tscn"}
 	};
 
 	// Method to safely switch scenes by a simple name (e.g., "Cellular")

@@ -38,6 +38,14 @@ text = "Perlin Noise"
 layout_mode = 2
 text = "Wave Function Collapse"
 
+[node name="Binary_Button" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Binary Space Partitioning"
+
+[node name="Walk_Button" type="Button" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+text = "Random Walk"
+
 [node name="Quit_Button" type="Button" parent="CenterContainer/VBoxContainer"]
 layout_mode = 2
 text = "Quit"

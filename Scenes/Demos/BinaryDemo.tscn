@@ -1,0 +1,41 @@
+[gd_scene load_steps=4 format=3 uid="uid://wldvs4v84nb3"]
+
+[ext_resource type="PackedScene" uid="uid://bjbibbysusx7t" path="res://Scenes/Demos/BaseDemo.tscn" id="1_1tuiy"]
+[ext_resource type="Script" uid="uid://col1381tb6m05" path="res://Scripts/Demos/BinaryDemo.cs" id="2_cei1f"]
+[ext_resource type="TileSet" uid="uid://dgah0hnb2adkw" path="res://Assets/BinaryGrassTileset.tres" id="3_cei1f"]
+
+[node name="BinaryDemo" instance=ExtResource("1_1tuiy")]
+script = ExtResource("2_cei1f")
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." index="0"]
+tile_set = ExtResource("3_cei1f")
+
+[node name="Label_Min_Depth" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="0"]
+layout_mode = 2
+text = "Min Depth: 7"
+
+[node name="Slider_Min_Depth" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="1"]
+layout_mode = 2
+min_value = 1.0
+max_value = 15.0
+value = 7.0
+
+[node name="Label_Max_Depth" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="2"]
+layout_mode = 2
+text = "Max Depth: 13"
+
+[node name="Slider_Max_Depth" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="3"]
+layout_mode = 2
+min_value = 1.0
+max_value = 15.0
+value = 13.0
+
+[node name="Label_Split" type="Label" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="4"]
+layout_mode = 2
+text = "Split Chance: 0.8"
+
+[node name="Slider_Split" type="HSlider" parent="UI/HUD/MarginContainer/PanelContainer/ControlsContainer/ScrollContainer/Hide_Box/SettingsContainer" index="5"]
+layout_mode = 2
+max_value = 1.0
+step = 0.01
+value = 0.8

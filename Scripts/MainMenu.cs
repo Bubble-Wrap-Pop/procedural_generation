@@ -17,12 +17,16 @@ public partial class MainMenu : Control
 		Button btnCellular = GetNode<Button>("CenterContainer/VBoxContainer/Cellular_Button");
 		Button btnPerlin = GetNode<Button>("CenterContainer/VBoxContainer/Perlin_Button");
 		Button btnWave = GetNode<Button>("CenterContainer/VBoxContainer/Wave_Button");
+		Button btnBinary = GetNode<Button>("CenterContainer/VBoxContainer/Binary_Button");
+		Button btnRandomWalk = GetNode<Button>("CenterContainer/VBoxContainer/Walk_Button");
 		Button btnQuit = GetNode<Button>("CenterContainer/VBoxContainer/Quit_Button");
 
 		// 3. Connect the "Pressed" signals to functions
 		btnCellular.Pressed += OnCellularPressed;
 		btnPerlin.Pressed += OnPerlinPressed;
 		btnWave.Pressed += OnWavePressed;
+		btnBinary.Pressed += OnBinaryPressed;
+		btnRandomWalk.Pressed += OnRandomWalkPressed;
 		btnQuit.Pressed += OnQuitPressed;
 
 		btnCellular.GrabFocus();
@@ -44,6 +48,18 @@ public partial class MainMenu : Control
 	{
 		// Tells the manager to load the scene with key "Wave"
 		_gameManager.LoadScene("Wave");
+	}
+
+	private void OnBinaryPressed()
+	{
+		// Tells the manager to load the scene with key "Binary"
+		_gameManager.LoadScene("Binary");
+	}
+
+	private void OnRandomWalkPressed()
+	{
+		// Tells the manager to load the scene with key "RandomWalk"
+		_gameManager.LoadScene("RandomWalk");
 	}
 
 	private void OnQuitPressed()
